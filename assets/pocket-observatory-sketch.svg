@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+<title id="title">Pocket Observatory</title>
+<desc id="desc">A hand-drawn ink illustration of a phone looking through a monocular on a motorised head and tripod, aimed at a target in a starry sky, with short exposures stacking into a picture of a galaxy on a big screen.</desc>
+<rect width="900" height="620" fill="#fff"/>
+<g fill="#111" font-family="Georgia,serif" text-anchor="middle">
+ <text x="450" y="70" font-size="42" font-weight="bold">pocket observatory</text>
+ <path d="M235 87 Q350 95 450 87 T668 89" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round"/>
+ <text x="450" y="115" font-size="18">tap a target, the rig finds it, and the picture builds on a big screen</text>
+</g>
+<g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+ <!-- stars -->
+ <g stroke-width="1.8">
+  <path d="M420 184v12m-6-6h12M662 244v12m-6-6h12M780 169v12m-6-6h12M832 276v12m-6-6h12M736 294v10m-5-5h10M86 199v12m-6-6h12M176 175v10m-5-5h10M404 296v10m-5-5h10"/>
+ </g>
+ <g fill="#111" stroke="none">
+  <circle cx="455" cy="160" r="2"/><circle cx="600" cy="290" r="2.2"/><circle cx="700" cy="165" r="1.8"/><circle cx="812" cy="225" r="2.2"/><circle cx="862" cy="166" r="1.8"/><circle cx="560" cy="272" r="1.8"/><circle cx="385" cy="166" r="2"/><circle cx="130" cy="262" r="2"/><circle cx="52" cy="272" r="1.8"/><circle cx="642" cy="318" r="1.8"/><circle cx="470" cy="332" r="2"/><circle cx="878" cy="330" r="1.8"/><circle cx="240" cy="190" r="1.8"/><circle cx="318" cy="222" r="1.8"/>
+ </g>
+ <!-- the target, and the line of sight to it -->
+ <circle cx="533" cy="196" r="30" stroke-width="1.8" stroke-dasharray="5 6"/>
+ <path d="M533 158v-8m0 84v8m-38-46h-8m84 0h8" stroke-width="1.8"/>
+ <path d="M533 196q-9-2-7-10 4-9 16-5 14 5 9 18-8 14-27 8-20-9-12-27 10-17 34-12" stroke-width="2"/>
+ <path d="M366 293 L500 216" stroke-width="1.8" stroke-dasharray="3 9"/>
+ <!-- tripod -->
+ <path d="M246 470 181 571m69-101 2 108m4-108 67 101" stroke-width="2.8"/>
+ <path d="M173 573l15-3m56 9 16 1m55-10 16 4" stroke-width="2.2"/>
+ <path d="M112 584q52-6 98-3m88 2q54-5 112 0" stroke-width="1.4"/>
+ <path d="M243 457l-1 13h17l-1-13" stroke-width="2.4" fill="#fff"/>
+ <!-- turntable -->
+ <path d="M196 446q2-12 54-12t54 12q-2 12-54 12t-54-12z" stroke-width="2.8" fill="#fff"/>
+ <!-- monocular -->
+ <path d="M189 378 335 283l24 42-155 79z" stroke-width="3" fill="#fff"/>
+ <path d="M316.500 295 339.500 335M218 359l17 29" stroke-width="2"/>
+ <path d="M343 287q9 17 20 36" stroke-width="1.5"/>
+ <!-- phone at the eyepiece -->
+ <path d="M154.500 321.500 202.500 404.800 194.700 409.300 146.700 326z" stroke-width="2.8" fill="#fff"/>
+ <!-- arm and tilt pivot -->
+ <path d="M238 438l4-70q8-18 16 0l5 70" stroke-width="2.8" fill="#fff"/>
+ <circle cx="250" cy="367" r="7" stroke-width="2.2" fill="#fff"/>
+ <circle cx="250" cy="367" r="1.600" fill="#111" stroke="none"/>
+ <!-- tilt arrow -->
+ <path d="M351 263Q334 245 311 234" stroke-width="2"/>
+ <path d="M351 263l-4-13m4 13-13-2M311 234l13 1m-13-1 8 10" stroke-width="2"/>
+ <!-- turn arrow -->
+ <path d="M196 464q16 9 36 11" stroke-width="2"/>
+ <path d="M232 475l-11-7m11 7-12 5" stroke-width="2"/>
+ <!-- link to the frames -->
+ <path d="M270 418q100 36 196 8" stroke-width="1.8" stroke-dasharray="2 8"/>
+ <path d="M466 426l-13-3m13 3-9 10" stroke-width="1.8"/>
+ <!-- short exposures, stacked -->
+ <path d="M476 388h58v44h-58z" stroke-width="2" fill="#fff"/>
+ <path d="M484 396h58v44h-58z" stroke-width="2" fill="#fff"/>
+ <path d="M492 404h58v44h-58z" stroke-width="2.2" fill="#fff"/>
+ <path d="M521 426q-5-1-4-6 2-5 9-3 8 3 5 10" stroke-width="1.3" stroke-dasharray="2 4"/>
+ <g fill="#111" stroke="none"><circle cx="503" cy="414" r="1.2"/><circle cx="540" cy="438" r="1.2"/><circle cx="537" cy="413" r="1"/><circle cx="505" cy="439" r="1"/></g>
+ <path d="M558 426h24m-9-7 9 7-9 7" stroke-width="2.2"/>
+ <!-- big screen -->
+ <path d="M592 342q130-5 258 1 4 78-1 158-128 5-256-1-5-80-1-158z" stroke-width="3" fill="#fff"/>
+ <path d="M712 501l-2 24m20-24 2 24m-44 3q34-5 66 0" stroke-width="2.6"/>
+ <path d="M720 418q-20-4-16-22 8-20 36-12 32 12 20 40-18 32-60 18-44-20-26-60 22-38 76-28" stroke-width="2.6"/>
+ <path d="M700 446q-34-2-52-30m118-36q28 10 30 44" stroke-width="1.3" stroke-dasharray="2 6"/>
+ <g fill="#111" stroke="none"><circle cx="622" cy="368" r="2"/><circle cx="818" cy="372" r="1.800"/><circle cx="640" cy="470" r="1.800"/><circle cx="806" cy="468" r="2.200"/><circle cx="768" cy="362" r="1.400"/><circle cx="668" cy="386" r="1.400"/></g>
+</g>
+<g fill="#111" font-family="Georgia,serif" font-size="18" text-anchor="middle">
+ <text x="104" y="312">phone</text>
+ <text x="228" y="278">12×50 monocular</text>
+ <text x="116" y="482">motorised head</text>
+ <text x="592" y="202" text-anchor="start">1. tap a target</text>
+ <text x="250" y="606">2. the rig turns and tilts to find it</text>
+ <text x="512" y="474" font-size="16">short exposures,</text>
+ <text x="512" y="493" font-size="16">stacked live</text>
+ <text x="376" y="474" font-size="16">over wi-fi</text>
+ <text x="720" y="556">3. the picture builds on a big screen</text>
+ <text x="700" y="600" font-size="16">the idea, not to scale; the head is not built yet</text>
+</g>
+<path d="M124 318l20 10M150 466l40-14" fill="none" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
