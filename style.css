@@ -389,11 +389,14 @@ footer > span:first-child { max-width: 34rem; }
   .article .article-illustration img { filter: invert(1); }
   .article .article-illustration figcaption { color: var(--muted); border-top-color: var(--rule); }
 }
-/* The essay to read first: words only, beside the name. */
+/* The essay to read first, beside the name, with its own sketch. */
 .lead-essay {
-  display: block; color: inherit; text-decoration: none;
-  border-left: 2px solid var(--accent); padding: .35rem 0 .45rem 1.6rem;
+  display: block; color: inherit; text-decoration: none; overflow: hidden;
+  background: var(--card); border: 1px solid var(--rule); border-radius: 6px; transition: border-color .2s;
 }
+.lead-essay:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--rule)); }
+.lead-essay img { display: block; width: 100%; height: auto; background: #fff; border-bottom: 1px solid #d5d5ce; }
+.lead-in { padding: 1.25rem 1.5rem 1.4rem; }
 .lead-essay .tag { margin: 0 0 .7rem; color: var(--accent); }
 .lead-title { font-size: clamp(1.6rem, 2.5vw, 2.15rem); line-height: 1.2; font-weight: 500; letter-spacing: -.01em; margin: 0 0 .8rem; text-wrap: balance; }
 .lead-essay p:not(.tag) { margin: 0; font-size: 1rem; line-height: 1.62; color: var(--muted); max-width: 30rem; }
@@ -406,7 +409,7 @@ footer > span:first-child { max-width: 34rem; }
 .feature.lead .feature-body h3 { font-size: clamp(1.5rem, 2.3vw, 1.95rem); line-height: 1.2; font-weight: 500; text-wrap: balance; }
 .feature.lead .feature-body p:not(.tag) { font-size: 1.05rem; max-width: 34rem; }
 @media (max-width: 820px) {
-  .lead-essay { margin-top: .5rem; padding-left: 1.1rem; }
+  .lead-essay { margin-top: .5rem; }
   .feature.lead { grid-template-columns: 1fr; gap: 0; }
   .feature.lead .feature-body { padding: 1.25rem 1.5rem 1.5rem; }
 }
