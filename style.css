@@ -350,7 +350,7 @@ h2.label { font-size:.82rem; font-weight:600; }
 /* Real pictures. */
 .shot { margin: 0; background: var(--bg-soft); border-bottom: 1px solid var(--rule); }
 .shot img { display: block; width: 100%; height: auto; }
-.shot figcaption, .hero-shot figcaption { font-family: var(--sans); font-size: .74rem; line-height: 1.5; color: var(--muted); padding: .55rem 1rem .65rem; }
+.shot figcaption { font-family: var(--sans); font-size: .74rem; line-height: 1.5; color: var(--muted); padding: .55rem 1rem .65rem; }
 /* A graph drawn on white: on screen, turn it dark and keep its line colours. */
 .shot-light { background: #fcfcfa; }
 @media screen {
@@ -360,9 +360,6 @@ h2.label { font-size:.82rem; font-weight:600; }
 .feature-project.split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: stretch; }
 .feature-project.split .shot { border-bottom: 0; border-right: 1px solid var(--rule); display: flex; flex-direction: column; justify-content: center; padding: .75rem .5rem .25rem; }
 @media print { .shot-light figcaption { color: #5b5952; } }
-.hero-shot { order: 2; margin: 0; }
-.hero-shot img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--rule); }
-.hero-shot figcaption { padding: .6rem 0 0; }
 .card-shot { padding: 0; overflow: hidden; }
 .card-shot .card-in { padding: 1.3rem 1.5rem 1.5rem; }
 .built-grid { margin-top: 1.25rem; }
@@ -379,7 +376,6 @@ h2.label { font-size:.82rem; font-weight:600; }
 footer a { color: inherit; }
 footer > span:first-child { max-width: 34rem; }
 @media (max-width: 820px) {
-  .hero-shot { order: 0; }
   .feature-project.split { grid-template-columns: 1fr; }
   .project-grid.one .project-card { grid-template-columns: 1fr; }
   .project-grid.one .project-mark { min-height: 130px; }
@@ -392,4 +388,25 @@ footer > span:first-child { max-width: 34rem; }
   .article .article-illustration { background: #000; }
   .article .article-illustration img { filter: invert(1); }
   .article .article-illustration figcaption { color: var(--muted); border-top-color: var(--rule); }
+}
+/* The essay to read first: words only, beside the name. */
+.lead-essay {
+  display: block; color: inherit; text-decoration: none;
+  border-left: 2px solid var(--accent); padding: .35rem 0 .45rem 1.6rem;
+}
+.lead-essay .tag { margin: 0 0 .7rem; color: var(--accent); }
+.lead-title { font-size: clamp(1.6rem, 2.5vw, 2.15rem); line-height: 1.2; font-weight: 500; letter-spacing: -.01em; margin: 0 0 .8rem; text-wrap: balance; }
+.lead-essay p:not(.tag) { margin: 0; font-size: 1rem; line-height: 1.62; color: var(--muted); max-width: 30rem; }
+.lead-essay .more { display: inline-block; margin-top: 1rem; font-family: var(--sans); font-size: .82rem; color: var(--link); }
+.lead-essay:hover .lead-title, .lead-essay:hover .more { color: var(--accent); }
+.lead-essay:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+/* The same essay leads the Writing section, larger than the two after it. */
+.feature.lead { grid-template-columns: minmax(0, 30rem) minmax(0, 1fr); gap: 2.5rem; }
+.feature.lead .feature-body { padding: 2.2rem 2.5rem 2.2rem 0; }
+.feature.lead .feature-body h3 { font-size: clamp(1.5rem, 2.3vw, 1.95rem); line-height: 1.2; font-weight: 500; text-wrap: balance; }
+.feature.lead .feature-body p:not(.tag) { font-size: 1.05rem; max-width: 34rem; }
+@media (max-width: 820px) {
+  .lead-essay { margin-top: .5rem; padding-left: 1.1rem; }
+  .feature.lead { grid-template-columns: 1fr; gap: 0; }
+  .feature.lead .feature-body { padding: 1.25rem 1.5rem 1.5rem; }
 }
